@@ -1,0 +1,10 @@
+build/
+.idea/
+.gradle
+.vscode/
+bin/
+*.log
+assesment_result.json
+filtered_logs.json
+.gradle/
+build/
